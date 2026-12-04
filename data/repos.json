@@ -109,7 +109,7 @@
     "full_name": "biocommons/hgvs",
     "html_url": "https://github.com/biocommons/hgvs",
     "description": "Python library to parse, format, validate, normalize, and map sequence variants according to HGVS Nomenclature (https://hgvs-nomenclature.org/).",
-    "stargazers_count": 294,
+    "stargazers_count": 295,
     "forks_count": 106,
     "open_issues_count": 33,
     "open_pr_count": 12,
@@ -118,7 +118,7 @@
       "tag_name": "1.5.7",
       "published_at": "2026-03-17T05:35:35Z"
     },
-    "updated_at": "2026-11-28T23:43:51Z",
+    "updated_at": "2026-12-03T21:46:45Z",
     "default_branch": "main",
     "private": false,
     "archived": false
