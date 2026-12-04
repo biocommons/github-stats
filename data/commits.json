@@ -315,6 +315,16 @@
     "repo": ".github"
   },
   {
+    "author_login": "jsstevenson",
+    "author_date": "2026-12-04T17:24:08Z",
+    "repo": ".github"
+  },
+  {
+    "author_login": "jsstevenson",
+    "author_date": "2026-12-04T18:45:13Z",
+    "repo": ".github"
+  },
+  {
     "author_login": "reece",
     "author_date": "2018-11-25T04:39:17Z",
     "repo": "anyvar"
@@ -2987,6 +2997,16 @@
   {
     "author_login": "chenyangsu",
     "author_date": "2026-11-27T15:48:50Z",
+    "repo": "anyvar"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-04T20:01:58Z",
+    "repo": "anyvar"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-04T20:21:48Z",
     "repo": "anyvar"
   },
   {
@@ -6262,6 +6282,16 @@
   {
     "author_login": "reece",
     "author_date": "2026-11-02T23:01:45Z",
+    "repo": "bioutils"
+  },
+  {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-11-27T00:57:23Z",
+    "repo": "bioutils"
+  },
+  {
+    "author_login": "jsstevenson",
+    "author_date": "2026-12-04T20:28:17Z",
     "repo": "bioutils"
   },
   {

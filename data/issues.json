@@ -3359,6 +3359,17 @@
     "closed_by": "theferrit32"
   },
   {
+    "id": 6800652335,
+    "number": 528,
+    "repo": "anyvar",
+    "created_at": "2026-12-04T20:22:32Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "bpblanken",
+    "labels": [],
+    "closed_by": null
+  },
+  {
     "id": 2095018790,
     "number": 6,
     "repo": "biocommons.github.io",

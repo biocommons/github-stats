@@ -25,6 +25,11 @@
     "repo": ".github"
   },
   {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-04T17:25:53Z",
+    "repo": ".github"
+  },
+  {
     "reviewer_login": "andreasprlic",
     "submitted_at": "2022-07-12T02:54:38Z",
     "repo": "anyvar"
@@ -3290,6 +3295,26 @@
     "repo": "anyvar"
   },
   {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-04T20:14:40Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "jsstevenson",
+    "submitted_at": "2026-12-04T20:51:54Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "bpblanken",
+    "submitted_at": "2026-12-04T21:23:12Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "bpblanken",
+    "submitted_at": "2026-12-04T21:23:45Z",
+    "repo": "anyvar"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2023-06-07T17:31:22Z",
     "repo": "biocommons.github.io"
@@ -3947,6 +3972,11 @@
   {
     "reviewer_login": "andreasprlic",
     "submitted_at": "2026-11-22T04:35:21Z",
+    "repo": "bioutils"
+  },
+  {
+    "reviewer_login": "jsstevenson",
+    "submitted_at": "2026-12-04T20:28:10Z",
     "repo": "bioutils"
   },
   {
