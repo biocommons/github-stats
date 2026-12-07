@@ -7359,6 +7359,17 @@
     "draft": false
   },
   {
+    "id": 5683035291,
+    "number": 969,
+    "repo": "hgvs",
+    "created_at": "2026-12-07T01:39:21Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "ZuolinCheng",
+    "draft": false
+  },
+  {
     "id": 89712043,
     "number": 1,
     "repo": "hgvs-eval",
@@ -9904,6 +9915,17 @@
     "number": 123,
     "repo": "template-py",
     "created_at": "2026-12-03T03:15:36Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
+    "id": 5680805322,
+    "number": 124,
+    "repo": "template-py",
+    "created_at": "2026-12-06T21:45:01Z",
     "closed_at": null,
     "merged_at": null,
     "state": "open",
