@@ -13880,14 +13880,15 @@
     "number": 732,
     "repo": "hgvs",
     "created_at": "2024-03-13T23:51:08Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-08T11:42:25Z",
+    "state": "closed",
     "author_login": "davmlaw",
     "labels": [
       "type:bug",
+      "closed-by-stale",
       "stale"
     ],
-    "closed_by": null
+    "closed_by": "github-actions[bot]"
   },
   {
     "id": 2202939365,
@@ -14766,13 +14767,13 @@
     "number": 881,
     "repo": "hgvs",
     "created_at": "2026-08-28T23:17:55Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-08T04:58:09Z",
+    "state": "closed",
     "author_login": "andreasprlic",
     "labels": [
       "stale"
     ],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 5586700801,
@@ -14859,11 +14860,11 @@
     "number": 920,
     "repo": "hgvs",
     "created_at": "2026-10-20T02:23:48Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-08T01:20:38Z",
+    "state": "closed",
     "author_login": "andreasprlic",
     "labels": [],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 6007230462,
@@ -14927,11 +14928,11 @@
     "number": 941,
     "repo": "hgvs",
     "created_at": "2026-11-03T04:28:14Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-08T05:01:45Z",
+    "state": "closed",
     "author_login": "andreasprlic",
     "labels": [],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 6281735708,
@@ -14960,13 +14961,13 @@
     "number": 960,
     "repo": "hgvs",
     "created_at": "2026-11-24T06:48:43Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-08T05:05:00Z",
+    "state": "closed",
     "author_login": "andreasprlic",
     "labels": [
       "type:bug"
     ],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 6734612889,
@@ -14999,6 +15000,30 @@
     "state": "open",
     "author_login": "reece",
     "labels": [],
+    "closed_by": null
+  },
+  {
+    "id": 6860921550,
+    "number": 975,
+    "repo": "hgvs",
+    "created_at": "2026-12-08T02:23:29Z",
+    "closed_at": "2026-12-08T04:19:51Z",
+    "state": "closed",
+    "author_login": "reece",
+    "labels": [],
+    "closed_by": "reece"
+  },
+  {
+    "id": 6863794934,
+    "number": 977,
+    "repo": "hgvs",
+    "created_at": "2026-12-08T05:50:50Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "andreasprlic",
+    "labels": [
+      "type:bug"
+    ],
     "closed_by": null
   },
   {
