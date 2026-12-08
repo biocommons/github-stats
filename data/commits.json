@@ -18970,6 +18970,11 @@
     "repo": "hgvs"
   },
   {
+    "author_login": "davmlaw",
+    "author_date": "2026-10-23T03:56:29Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "dependabot[bot]",
     "author_date": "2026-10-23T07:09:24Z",
     "repo": "hgvs"
@@ -19200,6 +19205,31 @@
     "repo": "hgvs"
   },
   {
+    "author_login": "bpblanken",
+    "author_date": "2026-11-11T05:20:02Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-11-11T05:20:02Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-11-11T16:58:57Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-11-11T17:00:38Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-11-11T17:04:00Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "dependabot[bot]",
     "author_date": "2026-11-13T04:46:51Z",
     "repo": "hgvs"
@@ -19280,8 +19310,18 @@
     "repo": "hgvs"
   },
   {
+    "author_login": "bpblanken",
+    "author_date": "2026-11-16T22:56:58Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "reece",
     "author_date": "2026-11-20T02:42:55Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-11-20T02:52:26Z",
     "repo": "hgvs"
   },
   {
@@ -19320,6 +19360,16 @@
     "repo": "hgvs"
   },
   {
+    "author_login": "davmlaw",
+    "author_date": "2026-11-25T02:18:08Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "chenyangsu",
+    "author_date": "2026-11-26T20:37:59Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "dependabot[bot]",
     "author_date": "2026-11-27T04:46:03Z",
     "repo": "hgvs"
@@ -19330,6 +19380,41 @@
     "repo": "hgvs"
   },
   {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T21:39:30Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T21:40:58Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T21:41:48Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T21:58:54Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T21:59:22Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T22:00:19Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T22:01:11Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "ZuolinCheng",
     "author_date": "2026-12-02T22:22:52Z",
     "repo": "hgvs"
@@ -19337,6 +19422,61 @@
   {
     "author_login": "ZuolinCheng",
     "author_date": "2026-12-02T22:33:44Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T22:41:40Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-02T23:33:27Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "ZuolinCheng",
+    "author_date": "2026-12-03T00:42:45Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "ZuolinCheng",
+    "author_date": "2026-12-03T01:06:47Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-03T01:52:08Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-03T03:05:31Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-03T03:10:18Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-03T03:24:17Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-04T17:37:37Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "ZuolinCheng",
+    "author_date": "2026-12-05T04:57:40Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "ZuolinCheng",
+    "author_date": "2026-12-05T05:03:22Z",
     "repo": "hgvs"
   },
   {
@@ -19462,6 +19602,61 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-08T05:04:58Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-08T05:08:12Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-08T16:29:07Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T16:34:25Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-08T16:40:06Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T17:06:07Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T17:10:36Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T17:14:12Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-08T19:08:46Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T19:11:04Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-08T19:12:40Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T23:13:42Z",
     "repo": "hgvs"
   },
   {
