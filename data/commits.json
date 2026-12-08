@@ -3010,6 +3010,16 @@
     "repo": "anyvar"
   },
   {
+    "author_login": "chenyangsu",
+    "author_date": "2026-12-07T14:52:13Z",
+    "repo": "anyvar"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-07T15:52:35Z",
+    "repo": "anyvar"
+  },
+  {
     "author_login": "reece",
     "author_date": "2014-12-25T00:12:29Z",
     "repo": "biocommons.github.io"
@@ -24357,6 +24367,21 @@
   {
     "author_login": "reece",
     "author_date": "2026-11-03T18:21:41Z",
+    "repo": "template-py"
+  },
+  {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-12-06T21:44:59Z",
+    "repo": "template-py"
+  },
+  {
+    "author_login": "korikuzma",
+    "author_date": "2026-12-07T12:50:47Z",
+    "repo": "template-py"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-08T00:07:15Z",
     "repo": "template-py"
   },
   {

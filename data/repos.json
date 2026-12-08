@@ -21,9 +21,9 @@
     "html_url": "https://github.com/ga4gh/anyvar",
     "description": "Lightweight, portable variation registration and retrieval",
     "stargazers_count": 18,
-    "forks_count": 8,
+    "forks_count": 9,
     "open_issues_count": 0,
-    "open_pr_count": 4,
+    "open_pr_count": 2,
     "contributors": 16,
     "latest_release": {
       "tag_name": "1.0.0",
@@ -111,8 +111,8 @@
     "description": "Python library to parse, format, validate, normalize, and map sequence variants according to HGVS Nomenclature (https://hgvs-nomenclature.org/).",
     "stargazers_count": 295,
     "forks_count": 107,
-    "open_issues_count": 33,
-    "open_pr_count": 17,
+    "open_issues_count": 35,
+    "open_pr_count": 18,
     "contributors": 45,
     "latest_release": {
       "tag_name": "1.5.7",

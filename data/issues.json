@@ -3269,13 +3269,13 @@
     "number": 508,
     "repo": "anyvar",
     "created_at": "2026-10-15T11:58:04Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-07T14:52:16Z",
+    "state": "closed",
     "author_login": "korikuzma",
     "labels": [
       "bug"
     ],
-    "closed_by": null
+    "closed_by": "jsstevenson"
   },
   {
     "id": 5866910324,
@@ -14976,6 +14976,28 @@
     "closed_at": null,
     "state": "open",
     "author_login": "davmlaw",
+    "labels": [],
+    "closed_by": null
+  },
+  {
+    "id": 6856749833,
+    "number": 972,
+    "repo": "hgvs",
+    "created_at": "2026-12-07T21:40:29Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "b0d0nne11",
+    "labels": [],
+    "closed_by": null
+  },
+  {
+    "id": 6858776055,
+    "number": 973,
+    "repo": "hgvs",
+    "created_at": "2026-12-07T23:51:12Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "reece",
     "labels": [],
     "closed_by": null
   },
