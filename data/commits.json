@@ -331,6 +331,21 @@
   },
   {
     "author_login": "reece",
+    "author_date": "2026-12-09T15:28:59Z",
+    "repo": ".github"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-09T15:30:06Z",
+    "repo": ".github"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-09T17:56:25Z",
+    "repo": ".github"
+  },
+  {
+    "author_login": "reece",
     "author_date": "2018-11-25T04:39:17Z",
     "repo": "anyvar"
   },
@@ -3022,6 +3037,11 @@
   {
     "author_login": "bpblanken",
     "author_date": "2026-12-07T15:52:35Z",
+    "repo": "anyvar"
+  },
+  {
+    "author_login": "bpblanken",
+    "author_date": "2026-12-09T17:16:27Z",
     "repo": "anyvar"
   },
   {
@@ -19657,6 +19677,31 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-08T23:13:42Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-09T02:32:52Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-09T14:25:22Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-09T14:28:11Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-09T15:29:17Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-09T18:10:40Z",
     "repo": "hgvs"
   },
   {

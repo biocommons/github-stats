@@ -23,7 +23,7 @@
     "stargazers_count": 18,
     "forks_count": 9,
     "open_issues_count": 0,
-    "open_pr_count": 4,
+    "open_pr_count": 3,
     "contributors": 16,
     "latest_release": {
       "tag_name": "1.0.0",
@@ -111,7 +111,7 @@
     "description": "Python library to parse, format, validate, normalize, and map sequence variants according to HGVS Nomenclature (https://hgvs-nomenclature.org/).",
     "stargazers_count": 295,
     "forks_count": 106,
-    "open_issues_count": 34,
+    "open_issues_count": 36,
     "open_pr_count": 2,
     "contributors": 49,
     "latest_release": {

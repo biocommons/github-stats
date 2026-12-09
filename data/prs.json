@@ -88,6 +88,17 @@
     "draft": false
   },
   {
+    "id": 5736535413,
+    "number": 21,
+    "repo": ".github",
+    "created_at": "2026-12-09T15:29:04Z",
+    "closed_at": "2026-12-09T17:56:26Z",
+    "merged_at": "2026-12-09T17:56:26Z",
+    "state": "closed",
+    "author_login": "reece",
+    "draft": false
+  },
+  {
     "id": 559726330,
     "number": 4,
     "repo": "anyvar",
@@ -2710,9 +2721,9 @@
     "number": 530,
     "repo": "anyvar",
     "created_at": "2026-12-09T06:01:43Z",
-    "closed_at": null,
-    "merged_at": null,
-    "state": "open",
+    "closed_at": "2026-12-09T17:16:28Z",
+    "merged_at": "2026-12-09T17:16:28Z",
+    "state": "closed",
     "author_login": "bpblanken",
     "draft": false
   },
@@ -2721,6 +2732,17 @@
     "number": 531,
     "repo": "anyvar",
     "created_at": "2026-12-09T06:05:39Z",
+    "closed_at": "2026-12-09T16:30:24Z",
+    "merged_at": "2026-12-09T16:30:24Z",
+    "state": "closed",
+    "author_login": "bpblanken",
+    "draft": false
+  },
+  {
+    "id": 5739506627,
+    "number": 532,
+    "repo": "anyvar",
+    "created_at": "2026-12-09T18:13:47Z",
     "closed_at": null,
     "merged_at": null,
     "state": "open",
@@ -7387,6 +7409,50 @@
     "created_at": "2026-12-08T19:08:51Z",
     "closed_at": "2026-12-08T19:11:05Z",
     "merged_at": "2026-12-08T19:11:05Z",
+    "state": "closed",
+    "author_login": "reece",
+    "draft": false
+  },
+  {
+    "id": 5735232310,
+    "number": 984,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T14:22:30Z",
+    "closed_at": "2026-12-09T14:28:12Z",
+    "merged_at": "2026-12-09T14:28:12Z",
+    "state": "closed",
+    "author_login": "reece",
+    "draft": false
+  },
+  {
+    "id": 5736541458,
+    "number": 987,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T15:29:22Z",
+    "closed_at": "2026-12-09T18:10:41Z",
+    "merged_at": "2026-12-09T18:10:41Z",
+    "state": "closed",
+    "author_login": "reece",
+    "draft": false
+  },
+  {
+    "id": 5739460417,
+    "number": 988,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T18:10:57Z",
+    "closed_at": "2026-12-09T18:32:18Z",
+    "merged_at": null,
+    "state": "closed",
+    "author_login": "reece",
+    "draft": false
+  },
+  {
+    "id": 5740848535,
+    "number": 991,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T19:37:06Z",
+    "closed_at": "2026-12-09T19:39:44Z",
+    "merged_at": null,
     "state": "closed",
     "author_login": "reece",
     "draft": false

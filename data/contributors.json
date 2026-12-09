@@ -335,9 +335,19 @@
     "first_contribution_at": "2026-11-26T20:37:59Z"
   },
   {
+    "login": "claude[bot]",
+    "avatar_url": "https://avatars.githubusercontent.com/claude[bot]",
+    "first_contribution_at": "2026-12-09T18:31:46Z"
+  },
+  {
     "login": "code-coverage-agent[bot]",
     "avatar_url": "https://avatars.githubusercontent.com/code-coverage-agent[bot]",
     "first_contribution_at": "2026-08-08T21:35:36Z"
+  },
+  {
+    "login": "coderabbitai[bot]",
+    "avatar_url": "https://avatars.githubusercontent.com/coderabbitai[bot]",
+    "first_contribution_at": "2026-12-09T14:25:08Z"
   },
   {
     "login": "copilot-pull-request-reviewer[bot]",

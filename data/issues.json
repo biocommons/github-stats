@@ -129,6 +129,19 @@
     "closed_by": null
   },
   {
+    "id": 6899093101,
+    "number": 20,
+    "repo": ".github",
+    "created_at": "2026-12-09T15:28:07Z",
+    "closed_at": "2026-12-09T17:56:28Z",
+    "state": "closed",
+    "author_login": "reece",
+    "labels": [
+      "type:feature"
+    ],
+    "closed_by": "reece"
+  },
+  {
     "id": 440851531,
     "number": 1,
     "repo": "anyvar",
@@ -3363,11 +3376,11 @@
     "number": 528,
     "repo": "anyvar",
     "created_at": "2026-12-04T20:22:32Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-09T17:16:30Z",
+    "state": "closed",
     "author_login": "bpblanken",
     "labels": [],
-    "closed_by": null
+    "closed_by": "bpblanken"
   },
   {
     "id": 2095018790,
@@ -15075,6 +15088,56 @@
     "number": 983,
     "repo": "hgvs",
     "created_at": "2026-12-09T02:32:34Z",
+    "closed_at": "2026-12-09T14:28:13Z",
+    "state": "closed",
+    "author_login": "reece",
+    "labels": [
+      "type:chore"
+    ],
+    "closed_by": "reece"
+  },
+  {
+    "id": 6898433019,
+    "number": 985,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T14:59:29Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "reece",
+    "labels": [
+      "type:bug"
+    ],
+    "closed_by": null
+  },
+  {
+    "id": 6899094465,
+    "number": 986,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T15:28:11Z",
+    "closed_at": "2026-12-09T18:10:42Z",
+    "state": "closed",
+    "author_login": "reece",
+    "labels": [
+      "type:chore"
+    ],
+    "closed_by": "reece"
+  },
+  {
+    "id": 6903679597,
+    "number": 989,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T19:10:55Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "reece",
+    "labels": [],
+    "closed_by": null
+  },
+  {
+    "id": 6904143738,
+    "number": 990,
+    "repo": "hgvs",
+    "created_at": "2026-12-09T19:35:57Z",
     "closed_at": null,
     "state": "open",
     "author_login": "reece",

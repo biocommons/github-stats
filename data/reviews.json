@@ -3325,6 +3325,41 @@
     "repo": "anyvar"
   },
   {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-09T12:23:05Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "jsstevenson",
+    "submitted_at": "2026-12-09T14:37:27Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "jsstevenson",
+    "submitted_at": "2026-12-09T14:37:35Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "bpblanken",
+    "submitted_at": "2026-12-09T16:30:12Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-09T17:14:38Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-09T18:23:57Z",
+    "repo": "anyvar"
+  },
+  {
+    "reviewer_login": "bpblanken",
+    "submitted_at": "2026-12-09T18:28:27Z",
+    "repo": "anyvar"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2023-06-07T17:31:22Z",
     "repo": "biocommons.github.io"
@@ -5672,6 +5707,61 @@
   {
     "reviewer_login": "reece",
     "submitted_at": "2026-12-08T23:12:29Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-09T14:25:08Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-09T18:03:07Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-09T18:13:27Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "claude[bot]",
+    "submitted_at": "2026-12-09T18:31:46Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "claude[bot]",
+    "submitted_at": "2026-12-09T18:41:32Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "claude[bot]",
+    "submitted_at": "2026-12-09T18:41:34Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "reece",
+    "submitted_at": "2026-12-09T18:52:13Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "claude[bot]",
+    "submitted_at": "2026-12-09T19:37:49Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-09T19:38:24Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-09T19:39:00Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-09T20:06:12Z",
     "repo": "hgvs"
   },
   {
