@@ -21,7 +21,6 @@ from loguru import logger
 
 # Configuration
 REPOS_TO_COLLECT = [
-    "anyvar",  # now ga4gh/anyvar; collected via GitHub redirect
     "seqrepo",
     "bioutils",
     "hgvs-eval",

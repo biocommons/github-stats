@@ -37,7 +37,6 @@ export const REPO_DISPLAY_NAMES: Record<string, string> = {
 }
 
 export const REPO_PYPI: Record<string, string> = {
-  anyvar: 'anyvar',
   seqrepo: 'biocommons.seqrepo',
   bioutils: 'bioutils',
   eutils: 'eutils',
