@@ -159,7 +159,7 @@
     "state": "closed",
     "author_login": "korikuzma",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -184,7 +184,7 @@
     "state": "closed",
     "author_login": "henrykironde",
     "labels": [
-      "stale"
+      "meta:stale"
     ],
     "closed_by": "henrykironde"
   },
@@ -224,7 +224,7 @@
     "author_login": "reece",
     "labels": [
       "type:feature",
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -238,7 +238,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -674,7 +674,6 @@
     "author_login": "bsgiles73",
     "labels": [
       "type:feature",
-      "keep alive",
       "meta:stale",
       "closed-by-stale"
     ],
@@ -2884,7 +2883,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2897,7 +2896,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2910,7 +2909,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2923,7 +2922,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2936,7 +2935,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2949,7 +2948,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2962,7 +2961,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2975,7 +2974,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -2988,7 +2987,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3001,7 +3000,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3014,8 +3013,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug",
-      "enhancement"
+      "type:bug",
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3028,7 +3027,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3041,7 +3040,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3054,7 +3053,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3067,7 +3066,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3080,7 +3079,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3104,7 +3103,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -3117,7 +3116,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -3130,7 +3129,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3143,7 +3142,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -3156,7 +3155,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -3169,7 +3168,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -4507,7 +4506,6 @@
     "author_login": "reece",
     "labels": [
       "type:feature",
-      "keep alive",
       "meta:stale",
       "closed-by-stale"
     ],
@@ -7730,8 +7728,8 @@
     "author_login": "reece",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -8249,8 +8247,8 @@
     "author_login": "reece",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -8783,8 +8781,8 @@
     "author_login": "akeeeshi",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -9187,8 +9185,8 @@
     "author_login": "sptaylor",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -9224,8 +9222,8 @@
     "author_login": "dhauge",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -9292,9 +9290,7 @@
     "closed_at": "2024-05-31T01:58:30Z",
     "state": "closed",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "github-actions[bot]"
   },
   {
@@ -9318,8 +9314,8 @@
     "author_login": "reece",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -9539,9 +9535,7 @@
     "closed_at": "2024-05-31T01:58:26Z",
     "state": "closed",
     "author_login": "akeeeshi",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "github-actions[bot]"
   },
   {
@@ -9587,7 +9581,7 @@
     "author_login": "EnriqueDMeneses",
     "labels": [
       "type:bug",
-      "stale"
+      "meta:stale"
     ],
     "closed_by": "reece"
   },
@@ -9744,9 +9738,7 @@
     "closed_at": "2024-05-31T01:58:25Z",
     "state": "closed",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "github-actions[bot]"
   },
   {
@@ -9813,8 +9805,8 @@
     "author_login": "melissacline",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -9906,8 +9898,8 @@
     "author_login": "sptaylor",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -10340,9 +10332,7 @@
     "closed_at": "2025-06-02T06:01:33Z",
     "state": "closed",
     "author_login": "cassiemk",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "andreasprlic"
   },
   {
@@ -10375,9 +10365,7 @@
     "closed_at": "2025-07-25T16:53:21Z",
     "state": "closed",
     "author_login": "davmlaw",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "reece"
   },
   {
@@ -10528,9 +10516,7 @@
     "closed_at": "2024-08-05T11:36:52Z",
     "state": "closed",
     "author_login": "mihaitodor",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "davmlaw"
   },
   {
@@ -10584,8 +10570,7 @@
     "state": "closed",
     "author_login": "holtgrewe",
     "labels": [
-      "type:feature",
-      "keep alive"
+      "type:feature"
     ],
     "closed_by": "andreasprlic"
   },
@@ -10755,8 +10740,8 @@
     "author_login": "davmlaw",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -10792,8 +10777,8 @@
     "author_login": "wlymanambry",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -10806,8 +10791,7 @@
     "state": "closed",
     "author_login": "andreasprlic",
     "labels": [
-      "type:feature",
-      "keep alive"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -10889,8 +10873,8 @@
     "author_login": "tedil",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -10904,8 +10888,8 @@
     "author_login": "davmlaw",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11015,8 +10999,8 @@
     "author_login": "andreasprlic",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11134,8 +11118,8 @@
     "author_login": "davmlaw",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11237,9 +11221,7 @@
     "closed_at": "2026-08-08T13:16:19Z",
     "state": "closed",
     "author_login": "davmlaw",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "reece"
   },
   {
@@ -11252,8 +11234,8 @@
     "author_login": "behrj",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11302,8 +11284,8 @@
     "author_login": "crutching",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11341,8 +11323,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "meta:stale",
-      "stale"
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -11356,8 +11337,8 @@
     "author_login": "msierk",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11451,8 +11432,7 @@
     "author_login": "theferrit32",
     "labels": [
       "meta:stale",
-      "closed-by-stale",
-      "stale"
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -11612,7 +11592,7 @@
     "author_login": "reece",
     "labels": [
       "type:bug",
-      "stale"
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -11626,7 +11606,7 @@
     "author_login": "reece",
     "labels": [
       "type:feature",
-      "stale"
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -11639,7 +11619,7 @@
     "state": "closed",
     "author_login": "andreasprlic",
     "labels": [
-      "stale"
+      "meta:stale"
     ],
     "closed_by": "reece"
   },
@@ -12021,7 +12001,7 @@
     "state": "closed",
     "author_login": "jpdna",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12035,7 +12015,7 @@
     "state": "closed",
     "author_login": "bwalsh",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12049,7 +12029,7 @@
     "state": "closed",
     "author_login": "nicoleruiz",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12063,7 +12043,7 @@
     "state": "closed",
     "author_login": "nicoleruiz",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12077,7 +12057,7 @@
     "state": "closed",
     "author_login": "nicoleruiz",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12091,7 +12071,7 @@
     "state": "closed",
     "author_login": "nicoleruiz",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12105,7 +12085,7 @@
     "state": "closed",
     "author_login": "nicoleruiz",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12163,7 +12143,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "project proposal"
+      "type:proposal"
     ],
     "closed_by": null
   },
@@ -12244,7 +12224,6 @@
     "labels": [
       "type:docs",
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12730,7 +12709,6 @@
     "labels": [
       "type:feature",
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12815,7 +12793,6 @@
     "labels": [
       "type:docs",
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12897,7 +12874,6 @@
     "labels": [
       "type:feature",
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -12956,7 +12932,6 @@
     "author_login": "reece",
     "labels": [
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -13019,7 +12994,6 @@
     "author_login": "reece",
     "labels": [
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -13070,7 +13044,6 @@
     "labels": [
       "type:feature",
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -13223,8 +13196,8 @@
     "author_login": "wlymanambry",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -13238,8 +13211,8 @@
     "author_login": "wlymanambry",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -13289,10 +13262,9 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "keep alive",
+      "meta:stale",
       "type:proposal",
-      "closed-by-stale",
-      "stale"
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -13307,8 +13279,8 @@
     "labels": [
       "type:bug",
       "type:docs",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -13383,8 +13355,8 @@
     "author_login": "jsstevenson",
     "labels": [
       "type:bug",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -13699,8 +13671,8 @@
     "author_login": "jsstevenson",
     "labels": [
       "type:feature",
-      "closed-by-stale",
-      "stale"
+      "meta:stale",
+      "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
   },
@@ -13835,7 +13807,6 @@
     "author_login": "theferrit32",
     "labels": [
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -13861,7 +13832,6 @@
     "author_login": "theferrit32",
     "labels": [
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -13885,9 +13855,7 @@
     "closed_at": "2024-03-26T14:13:33Z",
     "state": "closed",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "korikuzma"
   },
   {
@@ -13997,9 +13965,7 @@
     "closed_at": "2024-06-05T12:37:28Z",
     "state": "closed",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "jsstevenson"
   },
   {
@@ -14175,7 +14141,6 @@
     "author_login": "reece",
     "labels": [
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -14238,9 +14203,7 @@
     "closed_at": "2025-09-02T03:43:32Z",
     "state": "closed",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "reece"
   },
   {
@@ -14273,9 +14236,7 @@
     "closed_at": "2024-09-01T23:40:23Z",
     "state": "closed",
     "author_login": "korikuzma",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": "reece"
   },
   {
@@ -14317,7 +14278,6 @@
       "type:feature",
       "type:rfc",
       "meta:stale",
-      "keep alive",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -14331,8 +14291,7 @@
     "state": "closed",
     "author_login": "jsstevenson",
     "labels": [
-      "type:feature",
-      "keep alive"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14801,7 +14760,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14814,7 +14773,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14827,7 +14786,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14840,7 +14799,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14853,7 +14812,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14866,7 +14825,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14912,7 +14871,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -14947,7 +14906,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -14960,7 +14919,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15061,7 +15020,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15118,7 +15077,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -15406,7 +15365,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15694,7 +15653,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15795,7 +15754,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15874,7 +15833,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15887,7 +15846,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15900,7 +15859,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15913,7 +15872,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15926,7 +15885,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15939,7 +15898,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15952,7 +15911,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15976,7 +15935,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -15989,7 +15948,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16002,7 +15961,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16037,7 +15996,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16050,7 +16009,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16063,7 +16022,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16142,7 +16101,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16166,7 +16125,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16201,8 +16160,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement",
-      "stale",
+      "type:feature",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16249,7 +16208,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16306,7 +16265,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16330,7 +16289,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16343,7 +16302,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16367,7 +16326,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16380,7 +16339,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16393,7 +16352,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16406,7 +16365,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16419,7 +16378,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16432,7 +16391,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16445,7 +16404,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16458,7 +16417,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16471,7 +16430,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16484,7 +16443,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16508,7 +16467,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16521,7 +16480,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16534,7 +16493,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16547,7 +16506,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16560,8 +16519,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement",
-      "stale",
+      "type:feature",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16575,8 +16534,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement",
-      "stale",
+      "type:feature",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16590,7 +16549,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16603,7 +16562,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16616,7 +16575,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16629,7 +16588,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16642,7 +16601,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16655,7 +16614,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16679,7 +16638,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16692,7 +16651,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16705,7 +16664,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16718,7 +16677,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16731,7 +16690,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16744,7 +16703,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16757,7 +16716,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16770,7 +16729,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16783,7 +16742,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16796,7 +16755,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "won't fix"
+      "meta:wontfix"
     ],
     "closed_by": "reece"
   },
@@ -16809,7 +16768,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": null
   },
@@ -16822,7 +16781,7 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -16835,8 +16794,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "duplicate",
-      "enhancement"
+      "meta:duplicate",
+      "type:feature"
     ],
     "closed_by": "reece"
   },
@@ -16849,8 +16808,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement",
-      "stale",
+      "type:feature",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16864,8 +16823,8 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "enhancement",
-      "stale",
+      "type:feature",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16879,7 +16838,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "reece"
   },
@@ -16892,7 +16851,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "duplicate"
+      "meta:duplicate"
     ],
     "closed_by": "reece"
   },
@@ -16905,7 +16864,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16929,9 +16888,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
@@ -16942,9 +16899,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
@@ -16956,8 +16911,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "stale",
-      "resurrected",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -16982,8 +16936,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "stale",
-      "resurrected",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17030,7 +16983,7 @@
     "state": "open",
     "author_login": "jfreidin",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": null
   },
@@ -17043,7 +16996,7 @@
     "state": "open",
     "author_login": "akeeeshi",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": null
   },
@@ -17078,8 +17031,7 @@
     "state": "closed",
     "author_login": "reece",
     "labels": [
-      "stale",
-      "resurrected",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17092,9 +17044,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "reece",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
@@ -17106,7 +17056,7 @@
     "state": "closed",
     "author_login": "deannachurch",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17131,7 +17081,7 @@
     "state": "closed",
     "author_login": "ypchan",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17156,7 +17106,7 @@
     "state": "closed",
     "author_login": "nordhuang",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17181,7 +17131,7 @@
     "state": "closed",
     "author_login": "sstadick",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17205,9 +17155,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "ahwagner",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
@@ -17218,9 +17166,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "andreasprlic",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
@@ -17243,7 +17189,7 @@
     "state": "closed",
     "author_login": "soensz01",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17279,7 +17225,7 @@
     "state": "closed",
     "author_login": "korikuzma",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17292,9 +17238,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "holtgrewe",
-    "labels": [
-      "keep alive"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
@@ -17306,7 +17250,7 @@
     "state": "closed",
     "author_login": "pablosolar",
     "labels": [
-      "stale",
+      "meta:stale",
       "closed-by-stale"
     ],
     "closed_by": "github-actions[bot]"
@@ -17331,7 +17275,7 @@
     "state": "closed",
     "author_login": "anderspitman",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "anderspitman"
   },
@@ -17344,7 +17288,7 @@
     "state": "open",
     "author_login": "jsstevenson",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": null
   },
@@ -17357,7 +17301,7 @@
     "state": "open",
     "author_login": "DGMichael",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -17381,7 +17325,7 @@
     "state": "closed",
     "author_login": "koopmann",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": "koopmann"
   },
@@ -17394,7 +17338,7 @@
     "state": "closed",
     "author_login": "theferrit32",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "theferrit32"
   },
@@ -17407,7 +17351,7 @@
     "state": "closed",
     "author_login": "viktorxia",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": "viktorxia"
   },
@@ -17442,7 +17386,7 @@
     "state": "open",
     "author_login": "markgene",
     "labels": [
-      "bug"
+      "type:bug"
     ],
     "closed_by": null
   },
@@ -17466,7 +17410,7 @@
     "state": "open",
     "author_login": "jsstevenson",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
@@ -17479,7 +17423,7 @@
     "state": "open",
     "author_login": "jsstevenson",
     "labels": [
-      "enhancement"
+      "type:feature"
     ],
     "closed_by": null
   },
