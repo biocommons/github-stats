@@ -21,8 +21,7 @@ from loguru import logger
 
 # Configuration
 REPOS_TO_COLLECT = [
-    "anyvar",
-    "biocommons.seqrepo",
+    "seqrepo",
     "bioutils",
     "hgvs-eval",
     "hgvs",
@@ -33,7 +32,7 @@ REPOS_TO_COLLECT = [
     "biocommons.github.io",
     "github-stats",
     ".github",
-    "python-package",
+    "template-py",
     # archived
     "eutils",
 ]

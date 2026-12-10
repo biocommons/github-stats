@@ -11,7 +11,7 @@ export const ADMIN_REPOS = new Set([
   'biocommons.github.io',
   'github-stats',
   'infra',
-  'python-package'
+  'template-py'
 ])
 
 export const META_REPO_ADMIN = '__admin__'
@@ -33,13 +33,11 @@ export const REPO_SETS: RepoSetDef[] = [
 ]
 
 export const REPO_DISPLAY_NAMES: Record<string, string> = {
-  'biocommons.seqrepo': 'seqrepo',
   'biocommons.github.io': 'website',
 }
 
 export const REPO_PYPI: Record<string, string> = {
-  anyvar: 'anyvar',
-  'biocommons.seqrepo': 'biocommons.seqrepo',
+  seqrepo: 'biocommons.seqrepo',
   bioutils: 'bioutils',
   eutils: 'eutils',
   hgvs: 'hgvs',
