@@ -17101,6 +17101,11 @@
   },
   {
     "author_login": "reece",
+    "author_date": "2026-12-10T19:55:59Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
     "author_date": "2016-10-17T15:37:39Z",
     "repo": "hgvs-eval"
   },
@@ -17337,6 +17342,11 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-10T19:25:59Z",
+    "repo": "hgvs-eval"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-10T19:56:02Z",
     "repo": "hgvs-eval"
   },
   {
@@ -25732,6 +25742,11 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-10T19:26:09Z",
+    "repo": "uta"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-10T19:56:09Z",
     "repo": "uta"
   }
 ]
