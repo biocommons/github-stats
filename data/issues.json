@@ -133,11 +133,11 @@
     "number": 24,
     "repo": ".github",
     "created_at": "2026-12-10T19:50:53Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-10T23:25:37Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 2095018790,
