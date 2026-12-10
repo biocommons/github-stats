@@ -6,7 +6,7 @@
     "description": "Organization-wide GitHub configuration",
     "stargazers_count": 2,
     "forks_count": 0,
-    "open_issues_count": 3,
+    "open_issues_count": 4,
     "open_pr_count": 1,
     "contributors": 4,
     "latest_release": null,
@@ -93,7 +93,7 @@
     "stargazers_count": 295,
     "forks_count": 106,
     "open_issues_count": 36,
-    "open_pr_count": 2,
+    "open_pr_count": 3,
     "contributors": 49,
     "latest_release": {
       "tag_name": "1.5.7",
