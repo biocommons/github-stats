@@ -2460,6 +2460,21 @@
     "repo": "hgvs"
   },
   {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-10T23:40:39Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-10T23:42:43Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-10T23:43:15Z",
+    "repo": "hgvs"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2019-03-06T21:08:50Z",
     "repo": "seqrepo"

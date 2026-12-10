@@ -11599,9 +11599,7 @@
     "closed_at": null,
     "state": "open",
     "author_login": "reece",
-    "labels": [
-      "stale"
-    ],
+    "labels": [],
     "closed_by": null
   },
   {
