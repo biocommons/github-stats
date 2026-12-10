@@ -10,7 +10,6 @@ export const ADMIN_REPOS = new Set([
   '.github',
   'biocommons.github.io',
   'github-stats',
-  'infra',
   'template-py'
 ])
 

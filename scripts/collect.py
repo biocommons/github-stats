@@ -28,7 +28,6 @@ REPOS_TO_COLLECT = [
     "seqrepo-rest-service",
     "uta",
     # administrative / infrastructure
-    "infra",
     "biocommons.github.io",
     "github-stats",
     ".github",
