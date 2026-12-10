@@ -129,6 +129,17 @@
     "closed_by": "reece"
   },
   {
+    "id": 6929068586,
+    "number": 24,
+    "repo": ".github",
+    "created_at": "2026-12-10T19:50:53Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "reece",
+    "labels": [],
+    "closed_by": null
+  },
+  {
     "id": 2095018790,
     "number": 6,
     "repo": "biocommons.github.io",
@@ -3054,24 +3065,24 @@
     "number": 37,
     "repo": "github-stats",
     "created_at": "2026-05-17T18:11:30Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-10T19:51:09Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [
       "enhancement"
     ],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 6925084428,
     "number": 40,
     "repo": "github-stats",
     "created_at": "2026-05-17T18:11:20Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-10T19:51:07Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 6925256058,
@@ -3130,13 +3141,13 @@
     "number": 46,
     "repo": "github-stats",
     "created_at": "2026-12-10T17:44:11Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-10T19:51:04Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [
       "enhancement"
     ],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 6926647806,
