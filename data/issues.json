@@ -3143,13 +3143,13 @@
     "number": 47,
     "repo": "github-stats",
     "created_at": "2026-12-10T17:44:13Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-10T19:25:32Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [
       "bug"
     ],
-    "closed_by": null
+    "closed_by": "reece"
   },
   {
     "id": 213192343,

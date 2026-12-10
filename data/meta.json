@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-10T19:17:32.723435+00:00",
+  "collected_at": "2026-12-10T19:29:34.221382+00:00",
   "schema_version": "1.2",
   "repos": [
     ".github",
@@ -9,12 +9,11 @@
     "github-stats",
     "hgvs",
     "hgvs-eval",
-    "infra",
     "seqrepo",
     "seqrepo-rest-service",
     "template-py",
     "uta"
   ],
   "run_trigger": "repository_dispatch",
-  "collection_duration_ms": 114650
+  "collection_duration_ms": 108105
 }
