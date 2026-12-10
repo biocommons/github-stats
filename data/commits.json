@@ -17055,6 +17055,16 @@
     "repo": "hgvs"
   },
   {
+    "author_login": null,
+    "author_date": "2026-12-10T19:06:32Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-10T19:09:25Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "reece",
     "author_date": "2016-10-17T15:37:39Z",
     "repo": "hgvs-eval"
@@ -22252,6 +22262,16 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-08T00:43:34Z",
+    "repo": "template-py"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-10T19:06:32Z",
+    "repo": "template-py"
+  },
+  {
+    "author_login": "reece",
+    "author_date": "2026-12-10T19:09:30Z",
     "repo": "template-py"
   },
   {
