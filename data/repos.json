@@ -1,5 +1,37 @@
 [
   {
+    "name": ".github",
+    "full_name": "biocommons/.github",
+    "html_url": "https://github.com/biocommons/.github",
+    "description": "Organization-wide GitHub configuration",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "open_issues_count": 3,
+    "open_pr_count": 1,
+    "contributors": 4,
+    "latest_release": null,
+    "updated_at": "2026-10-24T01:23:49Z",
+    "default_branch": "main",
+    "private": false,
+    "archived": false
+  },
+  {
+    "name": "biocommons.github.io",
+    "full_name": "biocommons/biocommons.github.io",
+    "html_url": "https://github.com/biocommons/biocommons.github.io",
+    "description": "biocommons website, deployed to Read the Docs",
+    "stargazers_count": 1,
+    "forks_count": 2,
+    "open_issues_count": 0,
+    "open_pr_count": 4,
+    "contributors": 7,
+    "latest_release": null,
+    "updated_at": "2026-11-03T02:54:13Z",
+    "default_branch": "main",
+    "private": false,
+    "archived": false
+  },
+  {
     "name": "bioutils",
     "full_name": "biocommons/bioutils",
     "html_url": "https://github.com/biocommons/bioutils",
@@ -8,12 +40,47 @@
     "forks_count": 24,
     "open_issues_count": 3,
     "open_pr_count": 0,
-    "contributors": 18,
+    "contributors": 19,
     "latest_release": {
       "tag_name": "0.6.2",
       "published_at": "2026-10-14T22:10:17Z"
     },
     "updated_at": "2026-11-02T23:01:51Z",
+    "default_branch": "main",
+    "private": false,
+    "archived": false
+  },
+  {
+    "name": "eutils",
+    "full_name": "biocommons/eutils",
+    "html_url": "https://github.com/biocommons/eutils",
+    "description": "simplified searching, fetching, and parsing records from NCBI using their E-utilities interface",
+    "stargazers_count": 63,
+    "forks_count": 29,
+    "open_issues_count": 0,
+    "open_pr_count": 0,
+    "contributors": 14,
+    "latest_release": {
+      "tag_name": "0.6.1",
+      "published_at": "2025-12-07T23:32:55Z"
+    },
+    "updated_at": "2026-07-25T15:15:11Z",
+    "default_branch": "main",
+    "private": false,
+    "archived": true
+  },
+  {
+    "name": "github-stats",
+    "full_name": "biocommons/github-stats",
+    "html_url": "https://github.com/biocommons/github-stats",
+    "description": "GitHub repository statistics collection for biocommons repositories",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "open_issues_count": 2,
+    "open_pr_count": 0,
+    "contributors": 3,
+    "latest_release": null,
+    "updated_at": "2026-12-11T00:04:34Z",
     "default_branch": "main",
     "private": false,
     "archived": false
@@ -87,6 +154,41 @@
       "published_at": "2023-11-14T19:59:54Z"
     },
     "updated_at": "2026-11-03T19:29:08Z",
+    "default_branch": "main",
+    "private": false,
+    "archived": false
+  },
+  {
+    "name": "template-py",
+    "full_name": "biocommons/template-py",
+    "html_url": "https://github.com/biocommons/template-py",
+    "description": "Template for new biocommons packages, and source of configuration for periodic updates to derived packages",
+    "stargazers_count": 1,
+    "forks_count": 2,
+    "open_issues_count": 5,
+    "open_pr_count": 1,
+    "contributors": 8,
+    "latest_release": {
+      "tag_name": "0.0.6",
+      "published_at": "2025-08-31T20:43:00Z"
+    },
+    "updated_at": "2026-11-03T18:32:10Z",
+    "default_branch": "main",
+    "private": false,
+    "archived": false
+  },
+  {
+    "name": "uta",
+    "full_name": "biocommons/uta",
+    "html_url": "https://github.com/biocommons/uta",
+    "description": "Universal Transcript Archive: comprehensive genome-transcript alignments; multiple transcript sources, versions, and alignment methods; available as a docker image",
+    "stargazers_count": 73,
+    "forks_count": 27,
+    "open_issues_count": 27,
+    "open_pr_count": 1,
+    "contributors": 14,
+    "latest_release": null,
+    "updated_at": "2026-12-11T00:05:32Z",
     "default_branch": "main",
     "private": false,
     "archived": false
