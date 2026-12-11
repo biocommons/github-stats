@@ -2480,6 +2480,11 @@
     "repo": "hgvs"
   },
   {
+    "reviewer_login": "claude[bot]",
+    "submitted_at": "2026-12-11T00:38:16Z",
+    "repo": "hgvs"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2019-03-06T21:08:50Z",
     "repo": "seqrepo"
