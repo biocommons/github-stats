@@ -740,6 +740,11 @@
     "repo": "bioutils"
   },
   {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-11T01:59:26Z",
+    "repo": "bioutils"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2023-05-19T21:29:45Z",
     "repo": "eutils"
@@ -2532,6 +2537,16 @@
   {
     "reviewer_login": "copilot-pull-request-reviewer[bot]",
     "submitted_at": "2026-12-11T01:18:07Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-11T01:59:33Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-11T02:05:21Z",
     "repo": "hgvs"
   },
   {
