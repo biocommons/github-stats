@@ -93,13 +93,13 @@
     "stargazers_count": 295,
     "forks_count": 106,
     "open_issues_count": 35,
-    "open_pr_count": 4,
+    "open_pr_count": 5,
     "contributors": 49,
     "latest_release": {
       "tag_name": "1.5.7",
       "published_at": "2026-03-17T05:35:35Z"
     },
-    "updated_at": "2026-12-03T21:46:45Z",
+    "updated_at": "2026-12-11T14:41:08Z",
     "default_branch": "main",
     "private": false,
     "archived": false

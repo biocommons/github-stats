@@ -13895,7 +13895,8 @@
     "state": "open",
     "author_login": "reece",
     "labels": [
-      "type:feature"
+      "type:feature",
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -17302,7 +17303,8 @@
     "state": "open",
     "author_login": "DGMichael",
     "labels": [
-      "type:feature"
+      "type:feature",
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -17314,7 +17316,9 @@
     "closed_at": null,
     "state": "open",
     "author_login": "budsonjelmont",
-    "labels": [],
+    "labels": [
+      "meta:stale"
+    ],
     "closed_by": null
   },
   {
@@ -17364,7 +17368,9 @@
     "closed_at": null,
     "state": "open",
     "author_login": "anandsahuja",
-    "labels": [],
+    "labels": [
+      "meta:stale"
+    ],
     "closed_by": null
   },
   {
@@ -17399,7 +17405,9 @@
     "closed_at": null,
     "state": "open",
     "author_login": "jsstevenson",
-    "labels": [],
+    "labels": [
+      "meta:stale"
+    ],
     "closed_by": null
   },
   {
@@ -17411,7 +17419,8 @@
     "state": "open",
     "author_login": "jsstevenson",
     "labels": [
-      "type:feature"
+      "type:feature",
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -17424,7 +17433,8 @@
     "state": "open",
     "author_login": "jsstevenson",
     "labels": [
-      "type:feature"
+      "type:feature",
+      "meta:stale"
     ],
     "closed_by": null
   },
@@ -17436,7 +17446,9 @@
     "closed_at": null,
     "state": "open",
     "author_login": "cassiemk",
-    "labels": [],
+    "labels": [
+      "meta:stale"
+    ],
     "closed_by": null
   }
 ]
