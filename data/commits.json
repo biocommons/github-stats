@@ -17395,6 +17395,16 @@
     "repo": "hgvs"
   },
   {
+    "author_login": null,
+    "author_date": "2026-12-10T23:38:43Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-10T23:42:47Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "reece",
     "author_date": "2026-12-10T23:54:26Z",
     "repo": "hgvs"
@@ -17407,6 +17417,11 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-11T00:04:08Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": null,
+    "author_date": "2026-12-11T00:05:40Z",
     "repo": "hgvs"
   },
   {
@@ -17452,6 +17467,11 @@
   {
     "author_login": "reece",
     "author_date": "2026-12-11T02:13:53Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-12T16:21:03Z",
     "repo": "hgvs"
   },
   {

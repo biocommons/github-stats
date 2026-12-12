@@ -11912,11 +11912,11 @@
     "number": 982,
     "repo": "hgvs",
     "created_at": "2026-12-08T23:12:23Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-12T16:22:13Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [],
-    "closed_by": null
+    "closed_by": "andreasprlic"
   },
   {
     "id": 6885964584,
