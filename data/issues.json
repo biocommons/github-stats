@@ -11844,11 +11844,11 @@
     "number": 973,
     "repo": "hgvs",
     "created_at": "2026-12-07T23:51:12Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-16T20:44:28Z",
+    "state": "closed",
     "author_login": "reece",
     "labels": [],
-    "closed_by": null
+    "closed_by": "andreasprlic"
   },
   {
     "id": 6860921550,
