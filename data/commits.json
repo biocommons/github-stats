@@ -17490,6 +17490,11 @@
     "repo": "hgvs"
   },
   {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-12-11T04:43:58Z",
+    "repo": "hgvs"
+  },
+  {
     "author_login": "andreasprlic",
     "author_date": "2026-12-12T16:21:03Z",
     "repo": "hgvs"
@@ -17497,6 +17502,11 @@
   {
     "author_login": "andreasprlic",
     "author_date": "2026-12-12T18:23:47Z",
+    "repo": "hgvs"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-16T20:35:37Z",
     "repo": "hgvs"
   },
   {
