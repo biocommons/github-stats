@@ -145,9 +145,9 @@
     "html_url": "https://github.com/biocommons/seqrepo-rest-service",
     "description": "OpenAPI-based REST interface to biological sequences and sequence metadata",
     "stargazers_count": 6,
-    "forks_count": 6,
+    "forks_count": 7,
     "open_issues_count": 1,
-    "open_pr_count": 6,
+    "open_pr_count": 7,
     "contributors": 11,
     "latest_release": {
       "tag_name": "0.2.2",

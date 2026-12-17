@@ -6897,6 +6897,17 @@
     "draft": false
   },
   {
+    "id": 5882927673,
+    "number": 66,
+    "repo": "seqrepo-rest-service",
+    "created_at": "2026-12-17T08:41:32Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "MarcusOlivecrona",
+    "draft": false
+  },
+  {
     "id": 1488835751,
     "number": 15,
     "repo": "template-py",
