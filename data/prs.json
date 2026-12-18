@@ -5115,6 +5115,17 @@
     "draft": false
   },
   {
+    "id": 5900903166,
+    "number": 1003,
+    "repo": "hgvs",
+    "created_at": "2026-12-18T04:44:00Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
     "id": 89712043,
     "number": 1,
     "repo": "hgvs-eval",
