@@ -1562,6 +1562,17 @@
     "draft": false
   },
   {
+    "id": 5898465762,
+    "number": 137,
+    "repo": "bioutils",
+    "created_at": "2026-12-18T00:54:38Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
     "id": 79716422,
     "number": 135,
     "repo": "eutils",
