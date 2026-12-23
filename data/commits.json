@@ -3945,6 +3945,26 @@
     "repo": "bioutils"
   },
   {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-12-18T00:54:36Z",
+    "repo": "bioutils"
+  },
+  {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-12-22T19:25:12Z",
+    "repo": "bioutils"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-23T10:20:43Z",
+    "repo": "bioutils"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-23T10:20:53Z",
+    "repo": "bioutils"
+  },
+  {
     "author_login": null,
     "author_date": "2013-06-09T04:27:03Z",
     "repo": "eutils"
@@ -20531,6 +20551,21 @@
   },
   {
     "author_login": "dependabot[bot]",
+    "author_date": "2026-11-06T21:48:12Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-11-13T15:07:18Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-11-13T21:41:01Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "dependabot[bot]",
     "author_date": "2026-12-06T17:50:00Z",
     "repo": "seqrepo"
   },
@@ -20612,6 +20647,21 @@
   {
     "author_login": "andreasprlic",
     "author_date": "2026-12-23T10:14:33Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-23T10:19:09Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-23T10:19:30Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "andreasprlic",
+    "author_date": "2026-12-23T10:19:40Z",
     "repo": "seqrepo"
   },
   {
