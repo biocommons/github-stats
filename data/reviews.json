@@ -2605,6 +2605,16 @@
     "repo": "hgvs"
   },
   {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:10:50Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:11:14Z",
+    "repo": "hgvs"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2019-03-06T21:08:50Z",
     "repo": "seqrepo"
@@ -3127,6 +3137,31 @@
   {
     "reviewer_login": "reece",
     "submitted_at": "2026-11-03T01:20:24Z",
+    "repo": "seqrepo"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:12:49Z",
+    "repo": "seqrepo"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:13:11Z",
+    "repo": "seqrepo"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:13:36Z",
+    "repo": "seqrepo"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:14:25Z",
+    "repo": "seqrepo"
+  },
+  {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:17:08Z",
     "repo": "seqrepo"
   },
   {
