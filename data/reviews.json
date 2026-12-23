@@ -2625,6 +2625,11 @@
     "repo": "hgvs"
   },
   {
+    "reviewer_login": "andreasprlic",
+    "submitted_at": "2026-12-23T10:27:32Z",
+    "repo": "hgvs"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2019-03-06T21:08:50Z",
     "repo": "seqrepo"

@@ -11997,11 +11997,11 @@
     "number": 1002,
     "repo": "hgvs",
     "created_at": "2026-12-12T16:26:59Z",
-    "closed_at": null,
-    "state": "open",
+    "closed_at": "2026-12-23T10:28:10Z",
+    "state": "closed",
     "author_login": "andreasprlic",
     "labels": [],
-    "closed_by": null
+    "closed_by": "andreasprlic"
   },
   {
     "id": 7119022990,
