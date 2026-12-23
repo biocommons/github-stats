@@ -12030,6 +12030,17 @@
     "closed_by": null
   },
   {
+    "id": 7219394914,
+    "number": 1010,
+    "repo": "hgvs",
+    "created_at": "2026-12-23T14:56:10Z",
+    "closed_at": null,
+    "state": "open",
+    "author_login": "M-Colley",
+    "labels": [],
+    "closed_by": null
+  },
+  {
     "id": 183581420,
     "number": 5,
     "repo": "hgvs-eval",
