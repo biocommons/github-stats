@@ -2650,6 +2650,121 @@
     "repo": "hgvs"
   },
   {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-24T18:03:55Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "github-code-quality[bot]",
+    "submitted_at": "2026-12-24T18:18:27Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:23:42Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:23:43Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-24T18:25:34Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:04Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:05Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:06Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:06Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:07Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:08Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:08Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:09Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:10Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:37:10Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "github-code-quality[bot]",
+    "submitted_at": "2026-12-24T18:37:55Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "coderabbitai[bot]",
+    "submitted_at": "2026-12-24T18:37:59Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:38:35Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:38:36Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:38:37Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:38:37Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:38:38Z",
+    "repo": "hgvs"
+  },
+  {
+    "reviewer_login": "korikuzma",
+    "submitted_at": "2026-12-24T18:38:39Z",
+    "repo": "hgvs"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2019-03-06T21:08:50Z",
     "repo": "seqrepo"

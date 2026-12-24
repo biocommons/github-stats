@@ -5214,6 +5214,28 @@
     "draft": false
   },
   {
+    "id": 6032701283,
+    "number": 1013,
+    "repo": "hgvs",
+    "created_at": "2026-12-24T17:55:42Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "korikuzma",
+    "draft": false
+  },
+  {
+    "id": 6033049427,
+    "number": 1014,
+    "repo": "hgvs",
+    "created_at": "2026-12-24T18:17:00Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "korikuzma",
+    "draft": true
+  },
+  {
     "id": 89712043,
     "number": 1,
     "repo": "hgvs-eval",
