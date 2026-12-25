@@ -5247,6 +5247,39 @@
     "draft": true
   },
   {
+    "id": 6041540226,
+    "number": 1015,
+    "repo": "hgvs",
+    "created_at": "2026-12-25T04:44:19Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
+    "id": 6041541663,
+    "number": 1016,
+    "repo": "hgvs",
+    "created_at": "2026-12-25T04:44:25Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
+    "id": 6041543201,
+    "number": 1017,
+    "repo": "hgvs",
+    "created_at": "2026-12-25T04:44:31Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
     "id": 89712043,
     "number": 1,
     "repo": "hgvs-eval",

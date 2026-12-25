@@ -14501,7 +14501,9 @@
     "closed_at": null,
     "state": "open",
     "author_login": "jsstevenson",
-    "labels": [],
+    "labels": [
+      "meta:stale"
+    ],
     "closed_by": null
   },
   {
