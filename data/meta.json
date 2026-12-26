@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T15:09:28.370402+00:00",
+  "collected_at": "2026-12-26T19:37:26.620366+00:00",
   "schema_version": "1.2",
   "repos": [
     ".github",
@@ -15,5 +15,5 @@
     "uta"
   ],
   "run_trigger": "schedule",
-  "collection_duration_ms": 120148
+  "collection_duration_ms": 114851
 }

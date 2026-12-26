@@ -2765,6 +2765,11 @@
     "repo": "hgvs"
   },
   {
+    "reviewer_login": "copilot-pull-request-reviewer[bot]",
+    "submitted_at": "2026-12-26T17:07:23Z",
+    "repo": "hgvs"
+  },
+  {
     "reviewer_login": "reece",
     "submitted_at": "2019-03-06T21:08:50Z",
     "repo": "seqrepo"
