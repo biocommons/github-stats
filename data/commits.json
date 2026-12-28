@@ -20680,6 +20680,16 @@
     "repo": "seqrepo"
   },
   {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-12-25T21:44:59Z",
+    "repo": "seqrepo"
+  },
+  {
+    "author_login": "korikuzma",
+    "author_date": "2026-12-28T16:28:07Z",
+    "repo": "seqrepo"
+  },
+  {
     "author_login": "reece",
     "author_date": "2019-05-20T00:37:13Z",
     "repo": "seqrepo-rest-service"
@@ -23040,8 +23050,18 @@
     "repo": "template-py"
   },
   {
+    "author_login": "dependabot[bot]",
+    "author_date": "2026-12-23T20:34:24Z",
+    "repo": "template-py"
+  },
+  {
     "author_login": "korikuzma",
     "author_date": "2026-12-28T16:21:30Z",
+    "repo": "template-py"
+  },
+  {
+    "author_login": "korikuzma",
+    "author_date": "2026-12-28T16:26:56Z",
     "repo": "template-py"
   },
   {
