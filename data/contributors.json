@@ -230,11 +230,6 @@
     "first_contribution_at": "2026-10-18T23:11:38Z"
   },
   {
-    "login": "athaevar",
-    "avatar_url": "https://avatars.githubusercontent.com/athaevar",
-    "first_contribution_at": "2022-11-16T17:17:49Z"
-  },
-  {
     "login": "b0d0nne11",
     "avatar_url": "https://avatars.githubusercontent.com/b0d0nne11",
     "first_contribution_at": "2023-10-26T14:33:39Z"
@@ -272,7 +267,7 @@
   {
     "login": "bpeterman",
     "avatar_url": "https://avatars.githubusercontent.com/bpeterman",
-    "first_contribution_at": "2022-11-16T18:34:03Z"
+    "first_contribution_at": "2023-05-18T20:59:21Z"
   },
   {
     "login": "brechtmann",
@@ -350,34 +345,19 @@
     "first_contribution_at": "2026-11-26T20:37:59Z"
   },
   {
-    "login": "claude[bot]",
-    "avatar_url": "https://avatars.githubusercontent.com/claude[bot]",
-    "first_contribution_at": "2026-12-09T18:31:46Z"
-  },
-  {
     "login": "code-coverage-agent[bot]",
     "avatar_url": "https://avatars.githubusercontent.com/code-coverage-agent[bot]",
     "first_contribution_at": "2026-08-08T21:35:36Z"
   },
   {
-    "login": "coderabbitai[bot]",
-    "avatar_url": "https://avatars.githubusercontent.com/coderabbitai[bot]",
-    "first_contribution_at": "2026-12-09T14:25:08Z"
-  },
-  {
     "login": "copilot-pull-request-reviewer[bot]",
     "avatar_url": "https://avatars.githubusercontent.com/copilot-pull-request-reviewer[bot]",
-    "first_contribution_at": "2025-09-05T14:23:29Z"
+    "first_contribution_at": "2026-05-20T18:49:56Z"
   },
   {
     "login": "copilot-swe-agent[bot]",
     "avatar_url": "https://avatars.githubusercontent.com/copilot-swe-agent[bot]",
     "first_contribution_at": "2026-05-20T18:52:48Z"
-  },
-  {
-    "login": "cpeel",
-    "avatar_url": "https://avatars.githubusercontent.com/cpeel",
-    "first_contribution_at": "2022-11-07T18:59:00Z"
   },
   {
     "login": "creisle",
@@ -525,11 +505,6 @@
     "first_contribution_at": "2025-08-19T20:43:00Z"
   },
   {
-    "login": "github-code-quality[bot]",
-    "avatar_url": "https://avatars.githubusercontent.com/github-code-quality[bot]",
-    "first_contribution_at": "2026-08-09T19:46:29Z"
-  },
-  {
     "login": "gitter-badger",
     "avatar_url": "https://avatars.githubusercontent.com/gitter-badger",
     "first_contribution_at": "2016-10-18T05:24:43Z"
@@ -538,11 +513,6 @@
     "login": "gomoto",
     "avatar_url": "https://avatars.githubusercontent.com/gomoto",
     "first_contribution_at": "2022-05-03T22:52:44Z"
-  },
-  {
-    "login": "gostachowiak",
-    "avatar_url": "https://avatars.githubusercontent.com/gostachowiak",
-    "first_contribution_at": "2023-11-15T18:42:14Z"
   },
   {
     "login": "gromdimon",
