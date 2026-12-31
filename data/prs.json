@@ -4987,9 +4987,9 @@
     "number": 974,
     "repo": "hgvs",
     "created_at": "2026-12-08T02:20:24Z",
-    "closed_at": null,
-    "merged_at": null,
-    "state": "open",
+    "closed_at": "2026-12-31T20:02:13Z",
+    "merged_at": "2026-12-31T20:02:13Z",
+    "state": "closed",
     "author_login": "b0d0nne11",
     "draft": false
   },
