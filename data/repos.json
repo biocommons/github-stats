@@ -92,7 +92,7 @@
     "description": "Python library to parse, format, validate, normalize, and map sequence variants according to HGVS Nomenclature (https://hgvs-nomenclature.org/).",
     "stargazers_count": 296,
     "forks_count": 111,
-    "open_issues_count": 34,
+    "open_issues_count": 35,
     "open_pr_count": 9,
     "contributors": 49,
     "latest_release": {
