@@ -5324,6 +5324,17 @@
     "draft": false
   },
   {
+    "id": 6185909974,
+    "number": 1021,
+    "repo": "hgvs",
+    "created_at": "2027-01-01T21:48:24Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "amirlivneh",
+    "draft": false
+  },
+  {
     "id": 89712043,
     "number": 1,
     "repo": "hgvs-eval",
@@ -6633,6 +6644,28 @@
     "draft": false
   },
   {
+    "id": 6185922046,
+    "number": 246,
+    "repo": "seqrepo",
+    "created_at": "2027-01-01T21:49:20Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
+    "id": 6185923669,
+    "number": 247,
+    "repo": "seqrepo",
+    "created_at": "2027-01-01T21:49:27Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
     "id": 785033053,
     "number": 6,
     "repo": "seqrepo-rest-service",
@@ -7099,9 +7132,9 @@
     "number": 61,
     "repo": "seqrepo-rest-service",
     "created_at": "2026-11-27T22:16:59Z",
-    "closed_at": null,
+    "closed_at": "2027-01-01T22:19:45Z",
     "merged_at": null,
-    "state": "open",
+    "state": "closed",
     "author_login": "dependabot[bot]",
     "draft": false
   },
@@ -7176,6 +7209,17 @@
     "number": 68,
     "repo": "seqrepo-rest-service",
     "created_at": "2026-12-22T19:55:12Z",
+    "closed_at": null,
+    "merged_at": null,
+    "state": "open",
+    "author_login": "dependabot[bot]",
+    "draft": false
+  },
+  {
+    "id": 6186280445,
+    "number": 69,
+    "repo": "seqrepo-rest-service",
+    "created_at": "2027-01-01T22:20:15Z",
     "closed_at": null,
     "merged_at": null,
     "state": "open",
